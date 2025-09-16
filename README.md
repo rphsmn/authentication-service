@@ -1,2 +1,1 @@
-# authentication-service
-authentication-service API
+# authentication-service\n\nStarter microservice for Smart Parking. See src/server.js and src/routes/index.js
